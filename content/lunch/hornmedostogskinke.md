@@ -11,6 +11,7 @@ Ingredienser:
 - 75 g smør eller margarin
 - 3 dl matfløte eller melk
 - 750 g hvetemel, pluss litt til utbaking
+
 Fyll:
 - 18 skiver røkt skinke (ca. 200 g)
 - 18 skiver Jarlsberg eller annen ost (ca. 200 g)
