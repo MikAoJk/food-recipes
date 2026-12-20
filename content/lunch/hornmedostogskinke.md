@@ -26,5 +26,5 @@ Fremgangsmetode:
 3. Del deigen i tre like store emner på en melet benk. Kjevle hvert emne til en rund leiv på knapt 40 cm i diameter, og skjær hver leiv i seks trekanter.
 4. Legg én skive skinke og én skive ost på den brede delen av hver trekant. Ha på litt sennep, timian eller begge deler om ønskelig, og la kantene være frie. Rull fra den brede enden mot spissen, klem endene sammen så osten ikke renner ut, og bøy rullen til et horn. Legg hornene med spissen ned på stekebrettet.
 5. Dekk til hornene og la dem etterheve i ca. 15 minutter. Forvarm ovnen til 240 °C imens.
-6. Pensle hornene med sammenvispet egg og dryss over sesamfrø. Stek dem midt i ovnen i ca. 10 minutter, til de er gylne.
+6. Pensle hornene med sammenvispet egg og ta ein osteskive og grillkrydder oppå. Stek dem midt i ovnen i ca. 10 minutter, til de er gylne.
 Hornene kan fryses og varmes opp igjen i stekeovnen.
